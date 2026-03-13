@@ -7,7 +7,7 @@ searches the web in real time, and remembers conversation history.
 
 
 
-![Workflow Diagram](./photo.jpeg)
+
 
 ## 🧩 Components
 
